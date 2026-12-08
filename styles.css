@@ -1,0 +1,73 @@
+/* Module 1 font */
+@font-face{
+    font-family:"Source Sans 3";
+    src:url("fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
+    font-weight:200 900;
+    font-style:normal;
+    font-display:swap;
+}
+
+/* Module 1 tokens */
+:root{
+    --maroon:#8c1d40;
+    --gold:#ffc627;
+    --white:#fff;
+    --gray-100:#f1f1f1;
+    --gray-300:#d0d0d0;
+    --gray-500:#747474;
+    --gray-700:#404040;
+    --gray-900:#191919;
+    --font-body:"Source Sans 3",Arial,Helvetica,sans-serif;
+    --font-display:Georgia,"Times New Roman",serif;
+    --step--1:.875rem;
+    --step-0:1rem;
+    --step-1:1.25rem;
+    --step-2:clamp(1.5rem,1.2rem + 1.5vw,2.25rem);
+    --step-3:clamp(2rem,1.5rem + 2.5vw,3.5rem);
+    --space-3:1rem;
+    --radius:.5rem;
+    --measure:68ch;
+    --max:52rem;
+    --layer-raised:20;
+
+    --color-text:var(--gray-700);
+    --color-canvas:var(--gray-100);
+    --color-surface:var(--white);
+    --color-action:var(--maroon);
+    --color-accent:var(--gold);
+    --color-border:var(--gray-500);
+    --color-divider:var(--gray-300);
+    --color-focus:var(--gray-900);
+    --color-error:#b3261e;
+    --color-muted:#5c6670;
+}
+
+/* Module 1 selective reset */
+/* Counts the padding inside an element's width */
+*,*::before,*::after{
+    box-sizing:border-box;
+}
+/* This removes the browser's default 8px margin for the header to stretch around the screen*/
+body{
+    margin:0;
+}
+/* Makes the buttons and email field use the page's font so that the default browser doesn't */
+button,input,select,textarea{
+    font:inherit;
+}
+/* The figure's default 40px side margins get removed */
+figure{
+    margin-inline:0;
+}
+img{
+    max-width:100%;
+    height:auto;
+}
+/* Allows the top spacing to match sides */
+:where(h1,h2,p,ul,figure):where(:first-child){
+    margin-block-start:0;
+}
+/* keeps space between items. */
+:where(h1,h2,p,ul,figure):where(:last-child){
+    margin-block-end:0;
+}
