@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Request a Plot / Mesa Community Garden</title>
+  <meta name="description" content="Request for a raised bed or in ground plot at the Mesa Community Garden locations.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+
+    <a class="brand" href="index.html">Mesa Community Garden</a>
+
+    <nav aria-label="Primary navigation">
+
+      <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+
+      <ul class="nav-list" id="primary-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="heat.html">Growing in Heat</a></li>
+        <li><a href="request.html" aria-current="page">Request a Plot</a></li>
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <header class="page-header">
+    <p class="eyebrow">Reservation Inquiry: Mesa, Arizona</p>
+    <h1>Request For Garden Plot</h1>
+    <p class="lede">This is for Mesa residents that want to grow food and flowers! We have a shared plot for gardening this season. This form will take around 5 minutes to complete, and after submission, our staff will email you within 5 business dadys to confirm if we have a plot for you.</p>
+  </header>
+
+  <main id="main">
+
+    <section id="expectations">
+      <h2>Purpose and Expectations</h2>
+      <p>All fields are required unless stated as optional.</p>
+      <p><strong>Privacy:</strong> We only use your information for plot requests. Nothing is collected or stored.</p>
+    </section>
+
+    <section id="requirements">
+      <h2>Requirements and Validation</h2>
+      <p>Your name can only be up to 80 characters, an email must include an @, and the ZIP code must be 5 digits, Gardeners must range from 1-6, and the details box can only be 500 characters.</p>
+      <p>The form will not send if something needs to be fixed. Fix it using the hint under its label.</p>
+    </section>
+
+    <form method="get">
+      <fieldset>
+        <legend>Contact information</legend>
+        <p class="help">For responding back to your request.</p>
+        <div class="field">
+          <label for="name">Full name</label>
+          <p class="help" id="name-help">80 character max.</p>
+          <input id="name" name="name" type="text" autocomplete="name" required maxlength="80" aria-describedby="name-help">
+        </div>
+        <div class="paired-fields">
+          <div class="field">
+            <label for="email">Email address</label>
+            <p class="help" id="email-help">Example: name@example.com</p>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-help">
+          </div>
+          <div class="field">
+            <label for="phone">Phone number (optional)</label>
+            <p class="help" id="phone-help">Example: 480-123-3456</p>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-help">
+          </div>
+        </div>
+        <div class="field">
+          <label for="zip">ZIP code</label>
+          <p class="help" id="zip-help">5 digits. Example: 34677</p>
+          <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" required pattern="[0-9]{5}" aria-describedby="zip-help">
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Plot choices</legend>
+        <fieldset>
+          <legend>Plot size</legend>
+          <label class="choice"><input type="radio" name="plot_size" value="small" required> Raised bed (4 x 8 ft)</label>
+          <label class="choice"><input type="radio" name="plot_size" value="standard"> In ground plot (10 x 10 ft)</label>
+        </fieldset>
+        <div class="field">
+          <label for="location">Garden location</label>
+          <select id="location" name="location" required>
+            <option value="">Select a location</option>
+            <option value="west-mesa">West Mesa garden</option>
+            <option value="downtown-mesa">Downtown Mesa garden</option>
+            <option value="east-mesa">East Mesa garden</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="gardeners">Number of gardeners</label>
+          <p class="help" id="gardeners-help">Select 1 through 6.</p>
+          <input id="gardeners" name="gardeners" type="number" min="1" max="6" step="1" required aria-describedby="gardeners-help">
+        </div>
+        <label class="choice"><input type="checkbox" name="accessible_bed" value="yes">waist-high accessible bed (optional)</label>
+      </fieldset>
+      <div class="field">
+        <label for="details">Anything else we should know? (optional)</label>
+        <p class="help" id="details-help">For example, gardening experience or preferred month. Up to 500 characters.</p>
+        <textarea id="details" name="details" maxlength="500" aria-describedby="details-help"></textarea>
+      </div>
+      <label class="choice"><input type="checkbox" name="guidelines" value="agreed" required> I agree to follow the garden guidelines.</label>
+      <button type="submit">Send plot request</button>
+    </form>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mesa Community Garden</p>
+  </footer>
+
+</body>
+
+</html>
