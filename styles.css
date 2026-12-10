@@ -353,7 +353,7 @@ input:user-invalid,select:user-invalid,textarea:user-invalid{
 
 @supports (clip-path:polygon(0 0)){
     .page-header{
-        clip-path:polygon(0 0,100% 0,100% 90%,0 100%);
+        clip-path:polygon(0 0,100% 0,100% calc(100% - 2rem),0 100%);
     }
 }
 .js .nav-list.is-open{
