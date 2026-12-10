@@ -163,8 +163,8 @@ a{
     text-decoration:underline;
     text-underline-offset:.25em;
 }
-a:focus-visible,
-.menu-button:focus-visible{
+.site-header a:focus-visible,
+.site-header .menu-button:focus-visible{
     outline:3px solid var(--color-accent);
     outline-offset:2px;
 }
