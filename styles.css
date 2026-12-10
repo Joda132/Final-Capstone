@@ -209,7 +209,8 @@ a:focus-visible,
     max-width:var(--measure);
     font-size:var(--step-1);
 }
-main,
+main>section,
+form,
 footer{
     width:min(100% - 2rem,var(--max));
     margin-inline:auto;
